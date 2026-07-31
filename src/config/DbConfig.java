@@ -10,7 +10,7 @@ public class DbConfig {
 
     private static final String USER="root";
 
-    private static final String PASS="Vedant@2020";
+    private static final String PASS="your_password";
 
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL,USER,PASS);
